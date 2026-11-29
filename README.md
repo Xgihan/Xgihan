@@ -4,7 +4,7 @@
 <h1 align="center">Hi 👋, I'm Gihan Maduranga</h1>
 
 <h3 align="center">
-  UI/UX Designer | Frontend Developer | Aspiring Full-Stack Developer
+  Junior Full-Stack Developer | UI/UX Designer
 </h3>
 
 <p align="center">
@@ -27,16 +27,20 @@
 
 ## 👨‍💻 About Me
 
-I'm Gihan Maduranga, an HNDIT student at SLIATE, Sri Lanka, passionate about UI/UX Design and Web Development.
+I'm Gihan Maduranga, an HNDIT student at SLIATE, Sri Lanka,
+interested in Full-Stack Development and UI/UX Design.
 
-I enjoy combining creative design thinking with technical development to create modern, responsive, and user-friendly digital experiences.
+I enjoy combining creative design thinking with technical
+development to build modern, responsive, and user-friendly
+web applications.
 
-- 🎨 Interested in UI/UX Design and Product Design
-- 💻 Learning and building with React.js and JavaScript
-- 🚀 Experienced in developing academic full-stack projects
-- 🤖 Exploring AI-powered tools and development workflows
-- 🧩 Interested in solving real-world problems through technology
-- 📚 Always learning new technologies and improving my skills
+- 💻 Junior Full-Stack Developer
+- 🎨 Interested in UI/UX and Product Design
+- ⚛️ Building applications with React.js
+- 🛠️ Working with Node.js, Express.js and REST APIs
+- 🗄️ Learning and building with MongoDB and MySQL
+- 🤖 Exploring AI-powered development workflows
+- 📚 Continuously improving my technical and design skills
 
 ---
 
@@ -47,8 +51,7 @@ I enjoy combining creative design thinking with technical development to create 
 
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma" height="40" />
- 
+  <img src="https://skillicons.dev/icons?i=figma,canva" />
 </p>
 
 
@@ -64,7 +67,13 @@ I enjoy combining creative design thinking with technical development to create 
 ### ⚙️ Backend Development & Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+</p>
+
+### ⚙️ Backend Development & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
 ### 🔧 Tools & Platforms
